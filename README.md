@@ -1,7 +1,6 @@
 # Minecraft Infinite
-This repository was used to host an archive of "Minecraft Infinite" versions and report bugs with the mod, but has since been archived. 
-I am no longer updating or supporting the mod and I will not accept any bug reports. I don't care, even if there's some game breaking bug or crash. I've had enough. 
-For my own sanity, this project is discontinued. Below you will find some basic info and an install guide. Enjoy. 
+This repository is used to host an archive of "Minecraft Infinite" versions. I am not taking in any bug reports at this time. Furthermore, this project does not and will not support multiplayer.
+Below you will find some basic info and an install guide. Enjoy. 
 
 Common problems:
 * It is recommended to allocate at least 3GB of memory to the mod to ensure it runs smoothly. Technically it should work with only 1GB, but you may experience slowdown or crashes.
