@@ -1,7 +1,6 @@
 # Minecraft Infinite
 This repository is used to host an archive of "Minecraft Infinite" versions.
 Below you will find some basic info and an install guide. Enjoy.
-NOTE: This project does not and will not support multiplayer.
 
 Common problems:
 * It is recommended to allocate at least 3GB of memory to the mod to ensure it runs smoothly. Technically it should work with only 1GB, but you may experience slowdown or crashes.
@@ -12,6 +11,15 @@ How to install:
 * For first time install, get the instance zip file ("Latest.zip) and drag-and-drop it (or import from zip) to your MultiMC/Prism launcher.
 * For updating, get the latest version jar file from the archive, right-click your instance, go to the version tab, REMOVE the old jar and click "Add to jar", then select the downloaded jar file.
 * IMPORTANT! Make sure you are using Java 8. Java version 21 and higher will cause the mod to crash due to some bullshit incompatability issues between newer Java versions and LWJGL 2.9
+
+Important notes: 
+* This project does not and will not support multiplayer. It is strictly a single-player experience.
+* The mod is closed source as per Mojang EULA, but it is deobfuscated, so decompilation and modding is fairly straight-forward.
+* Snapshots will typically be released on Wednesdays (but not on a weekly basis, whenever I have something to show for), and contain early iterations of upcoming features. USE THEM AT YOUR OWN RISK! 
+* It is encouraged you provide feedback via the dedicated discussion channels for each update. For general ideas and suggestions, please use either the Ideas discussion channel or make a new issue using the "Suggestions" template.
+* Speaking of issues, please use and fill out the "bug report" template if reporting an issue! Be as descriptive as you can be, including replication steps. If there isn't enough information, your issue WILL be closed with no action taken.
+* If you have any direct questions, you can use the Q&A Discussion channel, but please note I may take a while to respond as I have a lot going on most the time.
+* If you've made something (be it an addon, adventure map or texture/language pack), feel free to share it in the "Show and tell" discussions channel.
 
 <img width="1694" height="769" alt="image" src="https://github.com/user-attachments/assets/55e932ac-f07a-4316-ba44-370ba41939ef" />
 
