@@ -17,9 +17,10 @@ Important notes:
 * The mod is closed source as per Mojang EULA, but it is deobfuscated, so decompilation and modding is fairly straight-forward.
 * Snapshots will typically be released on Wednesdays (but not on a weekly basis, whenever I have something to show for), and contain early iterations of upcoming features. USE THEM AT YOUR OWN RISK! 
 * It is encouraged you provide feedback via the dedicated discussion channels for each update. For general ideas and suggestions, please use either the Ideas discussion channel or make a new issue using the "Suggestions" template.
-* Speaking of issues, please use and fill out the "bug report" template if reporting an issue! Be as descriptive as you can be, including replication steps. If there isn't enough information, your issue WILL be closed with no action taken.
+* Speaking of issues, please use and fill out the "bug report" template if reporting an issue! Be as descriptive as you can be, including replication steps. If there isn't enough information, your issue WILL be closed or even deleted with no action taken. You have been warned.
 * If you have any direct questions, you can use the Q&A Discussion channel, but please note I may take a while to respond as I have a lot going on most the time.
 * If you've made something (be it an addon, adventure map or texture/language pack), feel free to share it in the "Show and tell" discussions channel.
+* I am working on a codebase documentation wiki in my spare time for anyone interested in making custom addons for the project. It will go over the basics, such as adding a new block or item, and how individual systems are designed to work. 
 
 <img width="1694" height="769" alt="image" src="https://github.com/user-attachments/assets/55e932ac-f07a-4316-ba44-370ba41939ef" />
 
