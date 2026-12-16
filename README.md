@@ -16,7 +16,7 @@ Important notes:
 * This project does not and will not support multiplayer. It is strictly a single-player experience.
 * The mod is closed source as per Mojang EULA, but it is deobfuscated, so decompilation and modding is fairly straight-forward.
 * Revisions will typically be released on Wednesdays (but not on a weekly basis, whenever I have something to show for), and contain early iterations of upcoming features. USE THEM AT YOUR OWN RISK! 
-* It is encouraged you provide feedback via the dedicated discussion channels for each update. For general ideas and suggestions, please use either the Ideas discussion channel or make a new issue using the "Suggestions" template.
+* For general ideas and suggestions, please make a new issue using the "Suggestions" template.
 * Speaking of issues, please use and fill out the "bug report" template if reporting an issue! Be as descriptive as you can be, including replication steps. If there isn't enough information, your issue WILL be closed or even deleted with no action taken. You have been warned.
 * If you have any direct questions, you can use the Q&A Discussion channel, but please note I may take a while to respond as I have a lot going on most the time.
 * If you've made something (be it an addon, adventure map or texture/language pack), feel free to share it in the "Show and tell" discussions channel.
